@@ -1,0 +1,46 @@
+body {
+    font-size: 18px;
+    background-color: rgb(247, 197, 247);
+}
+header{
+    background-color: black;
+}
+h1 {
+    text-align: center;
+    color: white;
+    margin: 20px;
+}
+img {
+    width: 20%;
+    
+}
+.simples {
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .simples2 {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: start;
+  }
+  
+  h2 {
+      font-size: 25px;
+      font-style: italic;
+      margin: 20px;
+  }
+  ul {
+      list-style-type:square;
+      font-size: 30px;
+      margin: 2px;
+      font-style: italic;
+      font-weight: 200;
+  }
+  h3 {
+      font-size: 25px;
+      margin: 20px;
+  }
+
+  
